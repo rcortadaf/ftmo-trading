@@ -1,0 +1,43 @@
+# FTMO Configuration
+account_size: 100000  # $100k challenge
+
+# FTMO Rules
+rules:
+  profit_target_pct: 10.0        # 10% profit target
+  max_daily_loss_pct: 3.0        # 3% max daily loss
+  max_total_loss_pct: 10.0       # 10% max total loss
+  best_day_rule_pct: 50.0        # 50% best day rule
+  min_trading_days: 4            # Minimum 4 trading days
+
+# Trading Parameters
+trading:
+  symbols:
+    - EURUSD
+    - GBPUSD
+    - USDJPY
+    - XAUUSD
+  timeframe: H1                  # 1 hour candles
+  position_sizing:
+    method: fixed_risk            # Fixed risk per trade
+    risk_per_trade_pct: 1.0       # 1% risk per trade
+    max_positions: 3              # Max 3 concurrent positions
+  
+# Risk Management
+risk:
+  use_stop_loss: true
+  stop_loss_method: ATR           # ATR-based stops
+  atr_multiplier: 1.5
+  use_take_profit: true
+  risk_reward_min: 2.0            # Minimum 1:2 R:R
+  
+# Backtest
+backtest:
+  train_period:
+    start: "2020-01-01"
+    end: "2022-12-31"
+  val_period:
+    start: "2023-01-01"
+    end: "2023-12-31"
+  test_period:
+    start: "2024-01-01"
+    end: "2024-12-31"
