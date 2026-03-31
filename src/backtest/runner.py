@@ -13,6 +13,7 @@ import argparse
 
 from backtest.engine import BacktestEngine
 from strategy.momentum import MomentumStrategy
+from strategy.nunchi_ensemble import NunchiEnsembleStrategy
 
 
 def load_config():
@@ -75,6 +76,9 @@ def main():
     # Crea estratègia
     print(f"\n🤖 Inicialitzant estratègia: {args.strategy}...")
     if args.strategy == 'momentum':
+        strategy = MomentumStrategy(config.get('trading', {}))
+    elif args.strategy == 'nunchi':
+        strategy = NunchiEnsembleStrategy(config.get('trading', {}))
         strategy = MomentumStrategy(config.get('trading', {}))
     else:
         print(f"ERROR: Estratègia '{args.strategy}' no implementada")
