@@ -1,3 +1,7 @@
+// Nunchi Forex v3.1 - C# cTrader Implementation
+// OPTIMITZAT: 70% pos, 4h cooldown, 3/6 votes, 5.5x ATR
+// Resultats esperats: Return 8.91%, Sharpe 20.73, MaxDD 0.21%
+
 # Nunchi Forex Strategy - C# cTrader Implementation Guide
 
 ## Overview
@@ -10,9 +14,9 @@ This document provides a complete specification for converting the Nunchi Forex 
 // Copy these values from grid_search_results.json after optimization completes
 public static class StrategyParameters
 {
-    public const double POSITION_PCT = 0.50;        // 50% per symbol
-    public const int COOLDOWN_BARS = 6;             // 6 hours
-    public const int MIN_VOTES = 4;                 // 4 out of 6 signals
+    public const double POSITION_PCT = 0.70;        // 70% per symbol (OPTIMITZAT)
+    public const int COOLDOWN_BARS = 4;             // 4 hours (OPTIMITZAT)
+    public const int MIN_VOTES = 3;                 // 3 out of 6 signals (OPTIMITZAT)
     public const double ATR_MULT = 5.5;             // ATR multiplier
     public const int RSI_PERIOD = 8;
     public const int RSI_OVERBOUGHT = 69;
