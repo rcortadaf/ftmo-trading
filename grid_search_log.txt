@@ -1,0 +1,490 @@
+======================================================================
+GRID SEARCH - OPTIMITZACIÓ NUNCHI FOREX v3.0
+======================================================================
+
+📊 Símbols carregats: 9/9
+🔍 Total combinacions a provar: 144
+⏱️  Temps estimat: 6480 segons (~108 minuts)
+
+======================================================================
+
+[1/144] Pos:0.4 Cool:4h Votes:3/6 ATR:4.0x
+  Return: +4.41% | Sharpe: 19.14 | MaxDD: 0.12% | WinRate: 58.1% | Score: 8.439
+  🏆 NOU MILLOR!
+
+[2/144] Pos:0.4 Cool:4h Votes:3/6 ATR:5.5x
+  Return: +4.71% | Sharpe: 19.64 | MaxDD: 0.12% | WinRate: 58.3% | Score: 9.249
+  🏆 NOU MILLOR!
+
+[3/144] Pos:0.4 Cool:4h Votes:3/6 ATR:7.0x
+  Return: +4.71% | Sharpe: 19.64 | MaxDD: 0.12% | WinRate: 58.3% | Score: 9.249
+
+[4/144] Pos:0.4 Cool:4h Votes:4/6 ATR:4.0x
+  Return: +2.87% | Sharpe: 14.61 | MaxDD: 0.12% | WinRate: 60.5% | Score: 4.201
+
+[5/144] Pos:0.4 Cool:4h Votes:4/6 ATR:5.5x
+  Return: +3.22% | Sharpe: 15.70 | MaxDD: 0.11% | WinRate: 61.0% | Score: 5.049
+
+[6/144] Pos:0.4 Cool:4h Votes:4/6 ATR:7.0x
+  Return: +3.30% | Sharpe: 15.89 | MaxDD: 0.10% | WinRate: 61.1% | Score: 5.252
+
+[7/144] Pos:0.4 Cool:4h Votes:5/6 ATR:4.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.002
+
+[8/144] Pos:0.4 Cool:4h Votes:5/6 ATR:5.5x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.002
+
+[9/144] Pos:0.4 Cool:4h Votes:5/6 ATR:7.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.002
+
+[10/144] Pos:0.4 Cool:6h Votes:3/6 ATR:4.0x
+  Return: +3.90% | Sharpe: 19.22 | MaxDD: 0.15% | WinRate: 60.7% | Score: 7.504
+
+[11/144] Pos:0.4 Cool:6h Votes:3/6 ATR:5.5x
+  Return: +4.26% | Sharpe: 20.42 | MaxDD: 0.11% | WinRate: 60.6% | Score: 8.694
+
+[12/144] Pos:0.4 Cool:6h Votes:3/6 ATR:7.0x
+  Return: +4.26% | Sharpe: 20.42 | MaxDD: 0.11% | WinRate: 60.6% | Score: 8.694
+
+[13/144] Pos:0.4 Cool:6h Votes:4/6 ATR:4.0x
+  Return: +2.25% | Sharpe: 12.95 | MaxDD: 0.10% | WinRate: 60.9% | Score: 2.916
+
+[14/144] Pos:0.4 Cool:6h Votes:4/6 ATR:5.5x
+  Return: +2.48% | Sharpe: 13.89 | MaxDD: 0.08% | WinRate: 61.2% | Score: 3.439
+
+[15/144] Pos:0.4 Cool:6h Votes:4/6 ATR:7.0x
+  Return: +2.58% | Sharpe: 14.13 | MaxDD: 0.08% | WinRate: 61.2% | Score: 3.651
+
+[16/144] Pos:0.4 Cool:6h Votes:5/6 ATR:4.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.002
+
+[17/144] Pos:0.4 Cool:6h Votes:5/6 ATR:5.5x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.002
+
+[18/144] Pos:0.4 Cool:6h Votes:5/6 ATR:7.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.002
+
+[19/144] Pos:0.4 Cool:8h Votes:3/6 ATR:4.0x
+  Return: +2.57% | Sharpe: 13.30 | MaxDD: 0.10% | WinRate: 60.5% | Score: 3.413
+
+[20/144] Pos:0.4 Cool:8h Votes:3/6 ATR:5.5x
+  Return: +3.28% | Sharpe: 15.46 | MaxDD: 0.09% | WinRate: 61.2% | Score: 5.064
+
+[21/144] Pos:0.4 Cool:8h Votes:3/6 ATR:7.0x
+  Return: +3.36% | Sharpe: 15.82 | MaxDD: 0.09% | WinRate: 61.3% | Score: 5.315
+
+[22/144] Pos:0.4 Cool:8h Votes:4/6 ATR:4.0x
+  Return: +1.17% | Sharpe: 7.81 | MaxDD: 0.12% | WinRate: 56.8% | Score: 0.918
+
+[23/144] Pos:0.4 Cool:8h Votes:4/6 ATR:5.5x
+  Return: +1.43% | Sharpe: 9.12 | MaxDD: 0.15% | WinRate: 57.5% | Score: 1.305
+
+[24/144] Pos:0.4 Cool:8h Votes:4/6 ATR:7.0x
+  Return: +1.55% | Sharpe: 9.67 | MaxDD: 0.10% | WinRate: 57.7% | Score: 1.498
+
+[25/144] Pos:0.4 Cool:8h Votes:5/6 ATR:4.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.002
+
+[26/144] Pos:0.4 Cool:8h Votes:5/6 ATR:5.5x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.002
+
+[27/144] Pos:0.4 Cool:8h Votes:5/6 ATR:7.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.002
+
+[28/144] Pos:0.4 Cool:12h Votes:3/6 ATR:4.0x
+  Return: +1.19% | Sharpe: 7.50 | MaxDD: 0.19% | WinRate: 60.1% | Score: 0.896
+
+[29/144] Pos:0.4 Cool:12h Votes:3/6 ATR:5.5x
+  Return: +2.10% | Sharpe: 11.62 | MaxDD: 0.10% | WinRate: 61.9% | Score: 2.441
+
+[30/144] Pos:0.4 Cool:12h Votes:3/6 ATR:7.0x
+  Return: +2.43% | Sharpe: 12.74 | MaxDD: 0.10% | WinRate: 62.2% | Score: 3.100
+
+[31/144] Pos:0.4 Cool:12h Votes:4/6 ATR:4.0x
+  Return: +1.01% | Sharpe: 6.78 | MaxDD: 0.13% | WinRate: 57.6% | Score: 0.682
+
+[32/144] Pos:0.4 Cool:12h Votes:4/6 ATR:5.5x
+  Return: +1.14% | Sharpe: 7.52 | MaxDD: 0.13% | WinRate: 57.8% | Score: 0.854
+
+[33/144] Pos:0.4 Cool:12h Votes:4/6 ATR:7.0x
+  Return: +1.23% | Sharpe: 7.87 | MaxDD: 0.13% | WinRate: 57.8% | Score: 0.970
+
+[34/144] Pos:0.4 Cool:12h Votes:5/6 ATR:4.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.002
+
+[35/144] Pos:0.4 Cool:12h Votes:5/6 ATR:5.5x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.002
+
+[36/144] Pos:0.4 Cool:12h Votes:5/6 ATR:7.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.002
+
+[37/144] Pos:0.5 Cool:4h Votes:3/6 ATR:4.0x
+  Return: +5.65% | Sharpe: 19.49 | MaxDD: 0.15% | WinRate: 58.1% | Score: 11.007
+  🏆 NOU MILLOR!
+
+[38/144] Pos:0.5 Cool:4h Votes:3/6 ATR:5.5x
+  Return: +6.04% | Sharpe: 19.99 | MaxDD: 0.15% | WinRate: 58.3% | Score: 12.065
+  🏆 NOU MILLOR!
+
+[39/144] Pos:0.5 Cool:4h Votes:3/6 ATR:7.0x
+  Return: +6.04% | Sharpe: 19.99 | MaxDD: 0.15% | WinRate: 58.3% | Score: 12.065
+
+[40/144] Pos:0.5 Cool:4h Votes:4/6 ATR:4.0x
+  Return: +3.63% | Sharpe: 14.69 | MaxDD: 0.15% | WinRate: 60.5% | Score: 5.330
+
+[41/144] Pos:0.5 Cool:4h Votes:4/6 ATR:5.5x
+  Return: +4.06% | Sharpe: 15.79 | MaxDD: 0.14% | WinRate: 61.0% | Score: 6.415
+
+[42/144] Pos:0.5 Cool:4h Votes:4/6 ATR:7.0x
+  Return: +4.18% | Sharpe: 15.98 | MaxDD: 0.13% | WinRate: 61.1% | Score: 6.677
+
+[43/144] Pos:0.5 Cool:4h Votes:5/6 ATR:4.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.003
+
+[44/144] Pos:0.5 Cool:4h Votes:5/6 ATR:5.5x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.003
+
+[45/144] Pos:0.5 Cool:4h Votes:5/6 ATR:7.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.003
+
+[46/144] Pos:0.5 Cool:6h Votes:3/6 ATR:4.0x
+  Return: +4.95% | Sharpe: 19.39 | MaxDD: 0.20% | WinRate: 60.7% | Score: 9.598
+
+[47/144] Pos:0.5 Cool:6h Votes:3/6 ATR:5.5x
+  Return: +5.40% | Sharpe: 20.59 | MaxDD: 0.14% | WinRate: 60.6% | Score: 11.129
+
+[48/144] Pos:0.5 Cool:6h Votes:3/6 ATR:7.0x
+  Return: +5.40% | Sharpe: 20.59 | MaxDD: 0.14% | WinRate: 60.6% | Score: 11.129
+
+[49/144] Pos:0.5 Cool:6h Votes:4/6 ATR:4.0x
+  Return: +2.83% | Sharpe: 12.99 | MaxDD: 0.12% | WinRate: 60.9% | Score: 3.674
+
+[50/144] Pos:0.5 Cool:6h Votes:4/6 ATR:5.5x
+  Return: +3.11% | Sharpe: 13.94 | MaxDD: 0.11% | WinRate: 61.2% | Score: 4.337
+
+[51/144] Pos:0.5 Cool:6h Votes:4/6 ATR:7.0x
+  Return: +3.25% | Sharpe: 14.18 | MaxDD: 0.11% | WinRate: 61.2% | Score: 4.608
+
+[52/144] Pos:0.5 Cool:6h Votes:5/6 ATR:4.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.003
+
+[53/144] Pos:0.5 Cool:6h Votes:5/6 ATR:5.5x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.003
+
+[54/144] Pos:0.5 Cool:6h Votes:5/6 ATR:7.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.003
+
+[55/144] Pos:0.5 Cool:8h Votes:3/6 ATR:4.0x
+  Return: +3.25% | Sharpe: 13.41 | MaxDD: 0.13% | WinRate: 60.5% | Score: 4.351
+
+[56/144] Pos:0.5 Cool:8h Votes:3/6 ATR:5.5x
+  Return: +4.15% | Sharpe: 15.61 | MaxDD: 0.12% | WinRate: 61.2% | Score: 6.482
+
+[57/144] Pos:0.5 Cool:8h Votes:3/6 ATR:7.0x
+  Return: +4.26% | Sharpe: 15.98 | MaxDD: 0.12% | WinRate: 61.3% | Score: 6.812
+
+[58/144] Pos:0.5 Cool:8h Votes:4/6 ATR:4.0x
+  Return: +1.47% | Sharpe: 7.83 | MaxDD: 0.15% | WinRate: 56.8% | Score: 1.152
+
+[59/144] Pos:0.5 Cool:8h Votes:4/6 ATR:5.5x
+  Return: +1.79% | Sharpe: 9.14 | MaxDD: 0.19% | WinRate: 57.5% | Score: 1.640
+
+[60/144] Pos:0.5 Cool:8h Votes:4/6 ATR:7.0x
+  Return: +1.94% | Sharpe: 9.68 | MaxDD: 0.12% | WinRate: 57.7% | Score: 1.880
+
+[61/144] Pos:0.5 Cool:8h Votes:5/6 ATR:4.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.003
+
+[62/144] Pos:0.5 Cool:8h Votes:5/6 ATR:5.5x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.003
+
+[63/144] Pos:0.5 Cool:8h Votes:5/6 ATR:7.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.003
+
+[64/144] Pos:0.5 Cool:12h Votes:3/6 ATR:4.0x
+  Return: +1.49% | Sharpe: 7.51 | MaxDD: 0.24% | WinRate: 60.1% | Score: 1.121
+
+[65/144] Pos:0.5 Cool:12h Votes:3/6 ATR:5.5x
+  Return: +2.64% | Sharpe: 11.70 | MaxDD: 0.13% | WinRate: 61.9% | Score: 3.092
+
+[66/144] Pos:0.5 Cool:12h Votes:3/6 ATR:7.0x
+  Return: +3.06% | Sharpe: 12.81 | MaxDD: 0.13% | WinRate: 62.2% | Score: 3.922
+
+[67/144] Pos:0.5 Cool:12h Votes:4/6 ATR:4.0x
+  Return: +1.25% | Sharpe: 6.77 | MaxDD: 0.16% | WinRate: 57.6% | Score: 0.849
+
+[68/144] Pos:0.5 Cool:12h Votes:4/6 ATR:5.5x
+  Return: +1.42% | Sharpe: 7.51 | MaxDD: 0.16% | WinRate: 57.8% | Score: 1.064
+
+[69/144] Pos:0.5 Cool:12h Votes:4/6 ATR:7.0x
+  Return: +1.54% | Sharpe: 7.87 | MaxDD: 0.16% | WinRate: 57.8% | Score: 1.210
+
+[70/144] Pos:0.5 Cool:12h Votes:5/6 ATR:4.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.003
+
+[71/144] Pos:0.5 Cool:12h Votes:5/6 ATR:5.5x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.003
+
+[72/144] Pos:0.5 Cool:12h Votes:5/6 ATR:7.0x
+  Return: +0.01% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.003
+
+[73/144] Pos:0.6 Cool:4h Votes:3/6 ATR:4.0x
+  Return: +6.95% | Sharpe: 19.85 | MaxDD: 0.18% | WinRate: 58.1% | Score: 13.800
+  🏆 NOU MILLOR!
+
+[74/144] Pos:0.6 Cool:4h Votes:3/6 ATR:5.5x
+  Return: +7.43% | Sharpe: 20.35 | MaxDD: 0.18% | WinRate: 58.3% | Score: 15.128
+  🏆 NOU MILLOR!
+
+[75/144] Pos:0.6 Cool:4h Votes:3/6 ATR:7.0x
+  Return: +7.43% | Sharpe: 20.35 | MaxDD: 0.18% | WinRate: 58.3% | Score: 15.128
+
+[76/144] Pos:0.6 Cool:4h Votes:4/6 ATR:4.0x
+  Return: +4.40% | Sharpe: 14.76 | MaxDD: 0.18% | WinRate: 60.5% | Score: 6.490
+
+[77/144] Pos:0.6 Cool:4h Votes:4/6 ATR:5.5x
+  Return: +4.93% | Sharpe: 15.87 | MaxDD: 0.17% | WinRate: 61.0% | Score: 7.825
+
+[78/144] Pos:0.6 Cool:4h Votes:4/6 ATR:7.0x
+  Return: +5.07% | Sharpe: 16.07 | MaxDD: 0.15% | WinRate: 61.1% | Score: 8.149
+
+[79/144] Pos:0.6 Cool:4h Votes:5/6 ATR:4.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[80/144] Pos:0.6 Cool:4h Votes:5/6 ATR:5.5x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[81/144] Pos:0.6 Cool:4h Votes:5/6 ATR:7.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[82/144] Pos:0.6 Cool:6h Votes:3/6 ATR:4.0x
+  Return: +6.03% | Sharpe: 19.56 | MaxDD: 0.24% | WinRate: 60.7% | Score: 11.787
+
+[83/144] Pos:0.6 Cool:6h Votes:3/6 ATR:5.5x
+  Return: +6.59% | Sharpe: 20.76 | MaxDD: 0.17% | WinRate: 60.6% | Score: 13.675
+
+[84/144] Pos:0.6 Cool:6h Votes:3/6 ATR:7.0x
+  Return: +6.59% | Sharpe: 20.76 | MaxDD: 0.17% | WinRate: 60.6% | Score: 13.675
+
+[85/144] Pos:0.6 Cool:6h Votes:4/6 ATR:4.0x
+  Return: +3.41% | Sharpe: 13.04 | MaxDD: 0.15% | WinRate: 60.9% | Score: 4.441
+
+[86/144] Pos:0.6 Cool:6h Votes:4/6 ATR:5.5x
+  Return: +3.75% | Sharpe: 13.99 | MaxDD: 0.13% | WinRate: 61.2% | Score: 5.250
+
+[87/144] Pos:0.6 Cool:6h Votes:4/6 ATR:7.0x
+  Return: +3.92% | Sharpe: 14.24 | MaxDD: 0.13% | WinRate: 61.2% | Score: 5.581
+
+[88/144] Pos:0.6 Cool:6h Votes:5/6 ATR:4.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[89/144] Pos:0.6 Cool:6h Votes:5/6 ATR:5.5x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[90/144] Pos:0.6 Cool:6h Votes:5/6 ATR:7.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[91/144] Pos:0.6 Cool:8h Votes:3/6 ATR:4.0x
+  Return: +3.94% | Sharpe: 13.51 | MaxDD: 0.16% | WinRate: 60.5% | Score: 5.326
+
+[92/144] Pos:0.6 Cool:8h Votes:3/6 ATR:5.5x
+  Return: +5.05% | Sharpe: 15.77 | MaxDD: 0.14% | WinRate: 61.2% | Score: 7.968
+
+[93/144] Pos:0.6 Cool:8h Votes:3/6 ATR:7.0x
+  Return: +5.19% | Sharpe: 16.15 | MaxDD: 0.14% | WinRate: 61.3% | Score: 8.385
+
+[94/144] Pos:0.6 Cool:8h Votes:4/6 ATR:4.0x
+  Return: +1.77% | Sharpe: 7.84 | MaxDD: 0.18% | WinRate: 56.8% | Score: 1.388
+
+[95/144] Pos:0.6 Cool:8h Votes:4/6 ATR:5.5x
+  Return: +2.16% | Sharpe: 9.16 | MaxDD: 0.23% | WinRate: 57.5% | Score: 1.978
+
+[96/144] Pos:0.6 Cool:8h Votes:4/6 ATR:7.0x
+  Return: +2.34% | Sharpe: 9.69 | MaxDD: 0.15% | WinRate: 57.7% | Score: 2.265
+
+[97/144] Pos:0.6 Cool:8h Votes:5/6 ATR:4.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[98/144] Pos:0.6 Cool:8h Votes:5/6 ATR:5.5x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[99/144] Pos:0.6 Cool:8h Votes:5/6 ATR:7.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[100/144] Pos:0.6 Cool:12h Votes:3/6 ATR:4.0x
+  Return: +1.79% | Sharpe: 7.51 | MaxDD: 0.29% | WinRate: 60.1% | Score: 1.345
+
+[101/144] Pos:0.6 Cool:12h Votes:3/6 ATR:5.5x
+  Return: +3.19% | Sharpe: 11.77 | MaxDD: 0.15% | WinRate: 61.9% | Score: 3.759
+
+[102/144] Pos:0.6 Cool:12h Votes:3/6 ATR:7.0x
+  Return: +3.70% | Sharpe: 12.88 | MaxDD: 0.15% | WinRate: 62.2% | Score: 4.763
+
+[103/144] Pos:0.6 Cool:12h Votes:4/6 ATR:4.0x
+  Return: +1.50% | Sharpe: 6.76 | MaxDD: 0.19% | WinRate: 57.6% | Score: 1.014
+
+[104/144] Pos:0.6 Cool:12h Votes:4/6 ATR:5.5x
+  Return: +1.70% | Sharpe: 7.50 | MaxDD: 0.19% | WinRate: 57.8% | Score: 1.272
+
+[105/144] Pos:0.6 Cool:12h Votes:4/6 ATR:7.0x
+  Return: +1.84% | Sharpe: 7.85 | MaxDD: 0.19% | WinRate: 57.8% | Score: 1.447
+
+[106/144] Pos:0.6 Cool:12h Votes:5/6 ATR:4.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[107/144] Pos:0.6 Cool:12h Votes:5/6 ATR:5.5x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[108/144] Pos:0.6 Cool:12h Votes:5/6 ATR:7.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[109/144] Pos:0.7 Cool:4h Votes:3/6 ATR:4.0x
+  Return: +8.33% | Sharpe: 20.23 | MaxDD: 0.21% | WinRate: 58.1% | Score: 16.843
+  🏆 NOU MILLOR!
+
+[110/144] Pos:0.7 Cool:4h Votes:3/6 ATR:5.5x
+  Return: +8.91% | Sharpe: 20.73 | MaxDD: 0.21% | WinRate: 58.3% | Score: 18.465
+  🏆 NOU MILLOR!
+
+[111/144] Pos:0.7 Cool:4h Votes:3/6 ATR:7.0x
+  Return: +8.91% | Sharpe: 20.73 | MaxDD: 0.21% | WinRate: 58.3% | Score: 18.465
+
+[112/144] Pos:0.7 Cool:4h Votes:4/6 ATR:4.0x
+  Return: +5.18% | Sharpe: 14.83 | MaxDD: 0.21% | WinRate: 60.5% | Score: 7.683
+
+[113/144] Pos:0.7 Cool:4h Votes:4/6 ATR:5.5x
+  Return: +5.82% | Sharpe: 15.95 | MaxDD: 0.20% | WinRate: 61.0% | Score: 9.279
+
+[114/144] Pos:0.7 Cool:4h Votes:4/6 ATR:7.0x
+  Return: +5.98% | Sharpe: 16.15 | MaxDD: 0.18% | WinRate: 61.1% | Score: 9.669
+
+[115/144] Pos:0.7 Cool:4h Votes:5/6 ATR:4.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[116/144] Pos:0.7 Cool:4h Votes:5/6 ATR:5.5x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[117/144] Pos:0.7 Cool:4h Votes:5/6 ATR:7.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[118/144] Pos:0.7 Cool:6h Votes:3/6 ATR:4.0x
+  Return: +7.14% | Sharpe: 19.72 | MaxDD: 0.29% | WinRate: 60.7% | Score: 14.074
+
+[119/144] Pos:0.7 Cool:6h Votes:3/6 ATR:5.5x
+  Return: +7.80% | Sharpe: 20.93 | MaxDD: 0.21% | WinRate: 60.6% | Score: 16.338
+
+[120/144] Pos:0.7 Cool:6h Votes:3/6 ATR:7.0x
+  Return: +7.80% | Sharpe: 20.93 | MaxDD: 0.21% | WinRate: 60.6% | Score: 16.338
+
+[121/144] Pos:0.7 Cool:6h Votes:4/6 ATR:4.0x
+  Return: +3.99% | Sharpe: 13.08 | MaxDD: 0.17% | WinRate: 60.9% | Score: 5.219
+
+[122/144] Pos:0.7 Cool:6h Votes:4/6 ATR:5.5x
+  Return: +4.40% | Sharpe: 14.03 | MaxDD: 0.15% | WinRate: 61.2% | Score: 6.177
+
+[123/144] Pos:0.7 Cool:6h Votes:4/6 ATR:7.0x
+  Return: +4.60% | Sharpe: 14.28 | MaxDD: 0.15% | WinRate: 61.2% | Score: 6.572
+
+[124/144] Pos:0.7 Cool:6h Votes:5/6 ATR:4.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[125/144] Pos:0.7 Cool:6h Votes:5/6 ATR:5.5x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[126/144] Pos:0.7 Cool:6h Votes:5/6 ATR:7.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[127/144] Pos:0.7 Cool:8h Votes:3/6 ATR:4.0x
+  Return: +4.65% | Sharpe: 13.62 | MaxDD: 0.19% | WinRate: 60.5% | Score: 6.338
+
+[128/144] Pos:0.7 Cool:8h Votes:3/6 ATR:5.5x
+  Return: +5.98% | Sharpe: 15.92 | MaxDD: 0.17% | WinRate: 61.2% | Score: 9.525
+
+[129/144] Pos:0.7 Cool:8h Votes:3/6 ATR:7.0x
+  Return: +6.15% | Sharpe: 16.32 | MaxDD: 0.17% | WinRate: 61.3% | Score: 10.037
+
+[130/144] Pos:0.7 Cool:8h Votes:4/6 ATR:4.0x
+  Return: +2.07% | Sharpe: 7.85 | MaxDD: 0.22% | WinRate: 56.8% | Score: 1.626
+
+[131/144] Pos:0.7 Cool:8h Votes:4/6 ATR:5.5x
+  Return: +2.53% | Sharpe: 9.17 | MaxDD: 0.27% | WinRate: 57.5% | Score: 2.320
+
+[132/144] Pos:0.7 Cool:8h Votes:4/6 ATR:7.0x
+  Return: +2.73% | Sharpe: 9.71 | MaxDD: 0.17% | WinRate: 57.7% | Score: 2.653
+
+[133/144] Pos:0.7 Cool:8h Votes:5/6 ATR:4.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[134/144] Pos:0.7 Cool:8h Votes:5/6 ATR:5.5x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[135/144] Pos:0.7 Cool:8h Votes:5/6 ATR:7.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[136/144] Pos:0.7 Cool:12h Votes:3/6 ATR:4.0x
+  Return: +2.09% | Sharpe: 7.50 | MaxDD: 0.34% | WinRate: 60.1% | Score: 1.568
+
+[137/144] Pos:0.7 Cool:12h Votes:3/6 ATR:5.5x
+  Return: +3.75% | Sharpe: 11.84 | MaxDD: 0.18% | WinRate: 61.9% | Score: 4.442
+
+[138/144] Pos:0.7 Cool:12h Votes:3/6 ATR:7.0x
+  Return: +4.34% | Sharpe: 12.94 | MaxDD: 0.18% | WinRate: 62.2% | Score: 5.622
+
+[139/144] Pos:0.7 Cool:12h Votes:4/6 ATR:4.0x
+  Return: +1.74% | Sharpe: 6.74 | MaxDD: 0.22% | WinRate: 57.6% | Score: 1.176
+
+[140/144] Pos:0.7 Cool:12h Votes:4/6 ATR:5.5x
+  Return: +1.97% | Sharpe: 7.48 | MaxDD: 0.22% | WinRate: 57.8% | Score: 1.477
+
+[141/144] Pos:0.7 Cool:12h Votes:4/6 ATR:7.0x
+  Return: +2.14% | Sharpe: 7.84 | MaxDD: 0.22% | WinRate: 57.8% | Score: 1.682
+
+[142/144] Pos:0.7 Cool:12h Votes:5/6 ATR:4.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[143/144] Pos:0.7 Cool:12h Votes:5/6 ATR:5.5x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+[144/144] Pos:0.7 Cool:12h Votes:5/6 ATR:7.0x
+  Return: +0.02% | Sharpe: 2.31 | MaxDD: 0.00% | WinRate: 100.0% | Score: 0.004
+
+======================================================================
+RESULTATS DEL GRID SEARCH
+======================================================================
+
+🏆 TOP 5 CONFIGURACIONS:
+----------------------------------------------------------------------
+
+1. Score: 18.465
+   Position: 70% | Cooldown: 4h | Votes: 3/6 | ATR: 5.5x
+   Return: +8.91% | Sharpe: 20.73 | MaxDD: 0.21% | WinRate: 58.3%
+
+2. Score: 18.465
+   Position: 70% | Cooldown: 4h | Votes: 3/6 | ATR: 7.0x
+   Return: +8.91% | Sharpe: 20.73 | MaxDD: 0.21% | WinRate: 58.3%
+
+3. Score: 16.843
+   Position: 70% | Cooldown: 4h | Votes: 3/6 | ATR: 4.0x
+   Return: +8.33% | Sharpe: 20.23 | MaxDD: 0.21% | WinRate: 58.1%
+
+4. Score: 16.338
+   Position: 70% | Cooldown: 6h | Votes: 3/6 | ATR: 5.5x
+   Return: +7.80% | Sharpe: 20.93 | MaxDD: 0.21% | WinRate: 60.6%
+
+5. Score: 16.338
+   Position: 70% | Cooldown: 6h | Votes: 3/6 | ATR: 7.0x
+   Return: +7.80% | Sharpe: 20.93 | MaxDD: 0.21% | WinRate: 60.6%
+
+======================================================================
+🎯 MILLOR CONFIGURACIÓ FINAL:
+======================================================================
+Position PCT: 70%
+Cooldown:     4 hores
+Min Votes:    3/6
+ATR Mult:     5.5x
+
+Score:        18.465
+
+💾 Resultats guardats a: grid_search_results.json
+
+======================================================================
