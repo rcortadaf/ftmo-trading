@@ -7,14 +7,18 @@ import pandas as pd
 from pathlib import Path
 import sys
 
-# Símbols disponibles
+# Símbols disponibles (10 parells majors)
 SYMBOLS = {
     'EURUSD': 'EURUSD=X',
     'GBPUSD': 'GBPUSD=X', 
     'USDJPY': 'USDJPY=X',
     'AUDUSD': 'AUDUSD=X',
     'USDCAD': 'USDCAD=X',
-    'XAUUSD': 'GC=F',  # Gold futures
+    'EURGBP': 'EURGBP=X',
+    'USDCHF': 'USDCHF=X',
+    'AUDJPY': 'AUDJPY=X',
+    'GBPJPY': 'GBPJPY=X',
+    'NZDUSD': 'NZDUSD=X',
 }
 
 def download_data(symbol: str, period: str = '2y', interval: str = '1h') -> pd.DataFrame:
