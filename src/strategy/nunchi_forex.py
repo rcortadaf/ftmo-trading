@@ -32,7 +32,7 @@ class NunchiForexStrategy:
     
     # Paràmetres finals de Nunchi (exp251)
     SYMBOLS = ["EURUSD", "GBPUSD", "USDJPY"]
-    POSITION_PCT = 0.08  # 8% per símbol (2.64% total per cada símbol dels 3)
+    POSITION_PCT = 0.30  # 30% per símbol (10% total)
     ATR_MULT = 5.5
     RSI_PERIOD = 8
     RSI_OVERBOUGHT = 69
@@ -44,8 +44,8 @@ class NunchiForexStrategy:
     MACD_SIGNAL = 9
     BB_PERIOD = 7
     BB_THRESHOLD = 90
-    COOLDOWN_BARS = 2
-    MIN_VOTES = 4  # Out of 6
+    COOLDOWN_BARS = 6  # 6 hours
+    MIN_VOTES = 4  # 4 out of 6
     BASE_THRESHOLD = 0.012
     VOL_LOOKBACK = 36
     TARGET_VOL = 0.015
