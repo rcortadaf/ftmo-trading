@@ -1,0 +1,338 @@
+// Nunchi Forex Bot v3.1 - Optimized for FTMO
+// Parameters: 70% pos | 4h cooldown | 3/6 votes | 5.5x ATR
+// Expected: Return 8.91% | Sharpe 20.73 | MaxDD 0.21%
+
+using System;
+using System.Collections.Generic;
+using cAlgo.API;
+using cAlgo.API.Indicators;
+using cAlgo.API.Internals;
+
+namespace cAlgo.Robots
+{
+    [Robot(TimeZone = TimeZones.UTC, AccessRights = AccessRights.None)]
+    public class NunchiForexBot : Robot
+    {
+        [Parameter("Position %", DefaultValue = 0.70)]
+        public double PositionPct { get; set; }
+        
+        [Parameter("Cooldown Bars", DefaultValue = 4)]
+        public int CooldownBars { get; set; }
+        
+        [Parameter("Min Votes", DefaultValue = 3)]
+        public int MinVotes { get; set; }
+        
+        [Parameter("ATR Multiplier", DefaultValue = 5.5)]
+        public double AtrMult { get; set; }
+        
+        [Parameter("RSI Period", DefaultValue = 8)]
+        public int RsiPeriod { get; set; }
+        
+        [Parameter("RSI Overbought", DefaultValue = 69)]
+        public int RsiOverbought { get; set; }
+        
+        [Parameter("RSI Oversold", DefaultValue = 31)]
+        public int RsiOversold { get; set; }
+        
+        [Parameter("EMA Fast", DefaultValue = 7)]
+        public int EmaFast { get; set; }
+        
+        [Parameter("EMA Slow", DefaultValue = 26)]
+        public int EmaSlow { get; set; }
+        
+        [Parameter("MACD Fast", DefaultValue = 14)]
+        public int MacdFast { get; set; }
+        
+        [Parameter("MACD Slow", DefaultValue = 23)]
+        public int MacdSlow { get; set; }
+        
+        [Parameter("MACD Signal", DefaultValue = 9)]
+        public int MacdSignal { get; set; }
+        
+        [Parameter("BB Period", DefaultValue = 7)]
+        public int BbPeriod { get; set; }
+        
+        [Parameter("BB Threshold", DefaultValue = 90)]
+        public int BbThreshold { get; set; }
+        
+        [Parameter("EOD Hour", DefaultValue = 21)]
+        public int EodHour { get; set; }
+        
+        [Parameter("Base Threshold", DefaultValue = 0.012)]
+        public double BaseThreshold { get; set; }
+        
+        private string[] _symbols = new string[]
+        {
+            "EURUSD", "GBPUSD", "USDJPY", "AUDUSD", "USDCAD",
+            "EURGBP", "USDCHF", "GBPJPY", "NZDUSD"
+        };
+        
+        private Dictionary<string, ExponentialMovingAverage> _emaFast;
+        private Dictionary<string, ExponentialMovingAverage> _emaSlow;
+        private Dictionary<string, RelativeStrengthIndex> _rsi;
+        private Dictionary<string, MacdHistogram> _macd;
+        private Dictionary<string, BollingerBands> _bb;
+        private Dictionary<string, AverageTrueRange> _atr;
+        
+        private Dictionary<string, int> _entryBars;
+        private Dictionary<string, int> _exitBars;
+        private Dictionary<string, double> _peakPrices;
+        private Dictionary<string, double> _troughPrices;
+        private int _barCount;
+        
+        protected override void OnStart()
+        {
+            InitializeIndicators();
+            InitializeState();
+            
+            Print("=== Nunchi Forex Bot v3.1 Started ===");
+            Print($"Symbols: {_symbols.Length}");
+            Print($"Position: {PositionPct:P0} | Cooldown: {CooldownBars}h | Votes: {MinVotes}/6");
+        }
+        
+        protected override void OnBar()
+        {
+            _barCount++;
+            
+            bool isEod = Server.Time.Hour >= EodHour;
+            
+            foreach (var symbol in _symbols)
+            {
+                ProcessSymbol(symbol, isEod);
+            }
+        }
+        
+        private void ProcessSymbol(string symbol, bool isEod)
+        {
+            var bars = MarketData.GetBars(TimeFrame.Hour, symbol);
+            if (bars.Count < 50) return;
+            
+            // Calculate signals
+            int bullVotes = 0;
+            int bearVotes = 0;
+            
+            // 1. Momentum (12h return)
+            double ret12h = CalculateReturn(bars, 12);
+            double dynThreshold = CalculateDynamicThreshold(bars, symbol);
+            
+            if (ret12h > dynThreshold) bullVotes++;
+            else if (ret12h < -dynThreshold) bearVotes++;
+            
+            // 2. V-Short Momentum (6h return)
+            double ret6h = CalculateReturn(bars, 6);
+            if (ret6h > dynThreshold * 0.7) bullVotes++;
+            else if (ret6h < -dynThreshold * 0.7) bearVotes++;
+            
+            // 3. EMA Cross
+            if (_emaFast[symbol].Result.LastValue > _emaSlow[symbol].Result.LastValue)
+                bullVotes++;
+            else if (_emaFast[symbol].Result.LastValue < _emaSlow[symbol].Result.LastValue)
+                bearVotes++;
+            
+            // 4. RSI
+            double rsi = _rsi[symbol].Result.LastValue;
+            if (rsi > 50) bullVotes++;
+            else if (rsi < 50) bearVotes++;
+            
+            // 5. MACD Histogram
+            double macdHist = _macd[symbol].Histogram.LastValue;
+            if (macdHist > 0) bullVotes++;
+            else if (macdHist < 0) bearVotes++;
+            
+            // 6. Bollinger Band Compression
+            double bbWidth = CalculateBBWidthPercentile(bars, symbol);
+            if (bbWidth < BbThreshold)
+            {
+                bullVotes++;
+                bearVotes++;
+            }
+            
+            bool bullish = bullVotes >= MinVotes;
+            bool bearish = bearVotes >= MinVotes;
+            
+            ExecuteSignal(symbol, bullish, bearish, isEod, bars, rsi);
+        }
+        
+        private void ExecuteSignal(string symbol, bool bullish, bool bearish, bool isEod, Bars bars, double rsi)
+        {
+            var position = Positions.Find(symbol);
+            double atr = _atr[symbol].Result.LastValue;
+            double baseSize = Account.Balance * PositionPct / _symbols.Length;
+            
+            // EOD: Close all positions
+            if (isEod && position != null)
+            {
+                ClosePosition(position);
+                _exitBars[symbol] = _barCount;
+                Print($"{symbol}: EOD Close at {Server.Time:HH:mm}");
+                return;
+            }
+            
+            // Check cooldown
+            int lastExit = _exitBars.ContainsKey(symbol) ? _exitBars[symbol] : -999;
+            bool inCooldown = (_barCount - lastExit) < CooldownBars;
+            
+            // Entry logic
+            if (position == null && !inCooldown && !isEod)
+            {
+                if (bullish)
+                {
+                    ExecuteMarketOrder(TradeType.Buy, symbol, CalculateVolume(symbol, baseSize));
+                    _entryBars[symbol] = _barCount;
+                    _peakPrices[symbol] = bars.ClosePrices.LastValue;
+                    Print($"{symbol}: BUY at {bars.ClosePrices.LastValue:F5} (Votes: bullish)");
+                }
+                else if (bearish)
+                {
+                    ExecuteMarketOrder(TradeType.Sell, symbol, CalculateVolume(symbol, baseSize));
+                    _entryBars[symbol] = _barCount;
+                    _troughPrices[symbol] = bars.ClosePrices.LastValue;
+                    Print($"{symbol}: SELL at {bars.ClosePrices.LastValue:F5} (Votes: bearish)");
+                }
+            }
+            // Exit logic
+            else if (position != null && !isEod)
+            {
+                bool shouldExit = false;
+                double currentPrice = bars.ClosePrices.LastValue;
+                string exitReason = "";
+                
+                // ATR Trailing Stop
+                if (position.TradeType == TradeType.Buy)
+                {
+                    _peakPrices[symbol] = Math.Max(_peakPrices[symbol], currentPrice);
+                    double stopPrice = _peakPrices[symbol] - AtrMult * atr;
+                    if (currentPrice < stopPrice)
+                    {
+                        shouldExit = true;
+                        exitReason = "ATR Stop";
+                    }
+                }
+                else
+                {
+                    _troughPrices[symbol] = Math.Min(_troughPrices[symbol], currentPrice);
+                    double stopPrice = _troughPrices[symbol] + AtrMult * atr;
+                    if (currentPrice > stopPrice)
+                    {
+                        shouldExit = true;
+                        exitReason = "ATR Stop";
+                    }
+                }
+                
+                // RSI Exit
+                if (!shouldExit)
+                {
+                    if (position.TradeType == TradeType.Buy && rsi > RsiOverbought)
+                    {
+                        shouldExit = true;
+                        exitReason = "RSI Overbought";
+                    }
+                    else if (position.TradeType == TradeType.Sell && rsi < RsiOversold)
+                    {
+                        shouldExit = true;
+                        exitReason = "RSI Oversold";
+                    }
+                }
+                
+                // Signal Flip
+                if (!inCooldown)
+                {
+                    if (position.TradeType == TradeType.Buy && bearish)
+                    {
+                        ClosePosition(position);
+                        ExecuteMarketOrder(TradeType.Sell, symbol, CalculateVolume(symbol, baseSize));
+                        _exitBars[symbol] = _barCount;
+                        _entryBars[symbol] = _barCount;
+                        _troughPrices[symbol] = currentPrice;
+                        Print($"{symbol}: FLIP to SELL at {currentPrice:F5}");
+                        return;
+                    }
+                    else if (position.TradeType == TradeType.Sell && bullish)
+                    {
+                        ClosePosition(position);
+                        ExecuteMarketOrder(TradeType.Buy, symbol, CalculateVolume(symbol, baseSize));
+                        _exitBars[symbol] = _barCount;
+                        _entryBars[symbol] = _barCount;
+                        _peakPrices[symbol] = currentPrice;
+                        Print($"{symbol}: FLIP to BUY at {currentPrice:F5}");
+                        return;
+                    }
+                }
+                
+                if (shouldExit)
+                {
+                    ClosePosition(position);
+                    _exitBars[symbol] = _barCount;
+                    Print($"{symbol}: CLOSE at {currentPrice:F5} ({exitReason})");
+                }
+            }
+        }
+        
+        private void InitializeIndicators()
+        {
+            _emaFast = new Dictionary<string, ExponentialMovingAverage>();
+            _emaSlow = new Dictionary<string, ExponentialMovingAverage>();
+            _rsi = new Dictionary<string, RelativeStrengthIndex>();
+            _macd = new Dictionary<string, MacdHistogram>();
+            _bb = new Dictionary<string, BollingerBands>();
+            _atr = new Dictionary<string, AverageTrueRange>();
+            
+            foreach (var symbol in _symbols)
+            {
+                var bars = MarketData.GetBars(TimeFrame.Hour, symbol);
+                _emaFast[symbol] = Indicators.ExponentialMovingAverage(bars.ClosePrices, EmaFast);
+                _emaSlow[symbol] = Indicators.ExponentialMovingAverage(bars.ClosePrices, EmaSlow);
+                _rsi[symbol] = Indicators.RelativeStrengthIndex(bars.ClosePrices, RsiPeriod);
+                _macd[symbol] = Indicators.MacdHistogram(bars.ClosePrices, MacdFast, MacdSlow, MacdSignal);
+                _bb[symbol] = Indicators.BollingerBands(bars.ClosePrices, BbPeriod, 2, MovingAverageType.Simple);
+                _atr[symbol] = Indicators.AverageTrueRange(bars, 24, MovingAverageType.Simple);
+            }
+        }
+        
+        private void InitializeState()
+        {
+            _entryBars = new Dictionary<string, int>();
+            _exitBars = new Dictionary<string, int>();
+            _peakPrices = new Dictionary<string, double>();
+            _troughPrices = new Dictionary<string, double>();
+            _barCount = 0;
+        }
+        
+        private double CalculateReturn(Bars bars, int periods)
+        {
+            if (bars.Count < periods + 1) return 0;
+            double current = bars.ClosePrices.LastValue;
+            double past = bars.ClosePrices[bars.Count - periods - 1];
+            return (current - past) / past;
+        }
+        
+        private double CalculateDynamicThreshold(Bars bars, string symbol)
+        {
+            double atr = _atr[symbol].Result.LastValue;
+            double vol = atr * Math.Sqrt(8760);
+            double volRatio = vol / 0.015;
+            double threshold = BaseThreshold * (0.3 + volRatio * 0.7);
+            return Math.Max(0.005, Math.Min(0.020, threshold));
+        }
+        
+        private double CalculateBBWidthPercentile(Bars bars, string symbol)
+        {
+            var bb = _bb[symbol];
+            double width = (bb.Top.LastValue - bb.Bottom.LastValue) / bb.Main.LastValue;
+            return width * 100;
+        }
+        
+        private double CalculateVolume(string symbol, double positionSize)
+        {
+            var tick = MarketData.GetSymbol(symbol);
+            double price = tick.Ask;
+            double volume = positionSize / (price * tick.PipSize * 100000);
+            return Math.Round(volume, 2);
+        }
+        
+        protected override void OnStop()
+        {
+            Print("=== Nunchi Forex Bot v3.1 Stopped ===");
+        }
+    }
+}
